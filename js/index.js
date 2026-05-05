@@ -1,7 +1,4 @@
 
-
-
-// 11
 let day = prompt('Haftaning kun raqami?');
 switch (Number (day)) {
     case 1: 
@@ -37,7 +34,6 @@ switch (Number (day)) {
 }
 
 
-// 12
 let miqdor = prompt ("Mahsulot sonini kiriting:");
 let narx;
 switch (true) {
@@ -52,7 +48,6 @@ console.log("Mahsulot narxi: " + narx + " so'm");
 console.log("Jami summa: " + jami + " so'm");
 
 
-// 13
 let fasl = prompt("Faslni kiriting (qish, bahor, yoz, kuz):");
 switch (fasl) {
     case "qish":
@@ -72,7 +67,7 @@ switch (fasl) {
 }
 
 
-// 14
+
 let ball = prompt ("O'yin ballini kiriting:");
 switch (true) {
         case (ball > 100):
@@ -87,7 +82,6 @@ switch (true) {
 
 
 
-// 15
 
 let tezlik = prompt ("Avtomobil tezligini kiriting:");
 switch (true) {
