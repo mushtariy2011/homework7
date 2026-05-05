@@ -1,57 +1,5 @@
- let day = prompt ('nechinchi oy?');
- switch (Number(day)) {
-   case 1:
-   console.log('qish');
-    break;
-   case 2 :
-    console.log ('qish')
-  break;
 
 
-   case 3:
-   console.log('Bahor');
-    break;
-   case 4 :
-    console.log ('Bahor')
-  break;
-
-     case 5:
-    console.log ('Bahor')
-  break;
-
-
-     case 6:
-    console.log ('yoz')
-  break;
-
-     case 7:
-    console.log ('yoz')
-  break;
-
-     case 8 :
-    console.log ('yoz')
-  break;
-
-
-     case 9:
-    console.log ('kuz')
-  break;
-
-     case 10 :
-    console.log ('kuz')
-  break;
-
-     case 11 :
-    console.log ('kuz')
-  break;
-
-     case 12 :
-    console.log ('qish')
-  break;
-
-      default: 
-    console.log('Siz manimcha marsda yashaysiz!')
-}
 
 // 11
 let day = prompt('Haftaning kun raqami?');
